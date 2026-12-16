@@ -1,0 +1,16 @@
+{
+  "schema": 1,
+  "repository": "btc-migration-kit",
+  "commit": "4d1384495180c3ebcdeefb2a9974fb4b399a887a",
+  "module": "bmk-wasm",
+  "manifestSha256": "8a69bdeca31d7587f2e2ec47b314bf4446c1abfbbc88bab5feda52cc1ecc567a",
+  "files": {
+    "bmk_wasm.d.ts": "8df3a1efd3bb8cc9cfff6fab0a846713214728922c187252816626c3fefc361a",
+    "bmk_wasm.js": "6337562361f997d6f407dfa012dd3c5b2b881a2a6797f271e401779be9ff076c",
+    "bmk_wasm_bg.wasm": "4eacbec0402195fef2c5295d9e2cfcc9995b9bad9de0c0f8a3161ff09129cc01",
+    "rapport-bmk-scan.json": "a47ae40df6250fc5eea12c7f6514c79beb5574e3bfa956f5e4846869d314bb44",
+    "regtest-addresses.txt": "df0f1c508728ddfe1f6e38d1879092d255546c7064ebfdb072412480671f1285",
+    "regtest-facts.json": "53ac190d9e3dfa61b73b42597f8d3fffa4c97c517c22a2fe6fd815f87725abea"
+  },
+  "report": "bmk scan --network regtest --facts regtest-facts.json --addresses regtest-addresses.txt --out rapport-bmk-scan.json"
+}
